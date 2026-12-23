@@ -1,0 +1,453 @@
+<div id="redkeep-nestora-404">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap');
+
+    /* Esconde cabeçalhos e rodapés padrão do tema WordPress */
+    .wp-site-blocks > header,
+    .wp-site-blocks > footer,
+    .site-header,
+    .site-footer,
+    #masthead,
+    #colophon,
+    .entry-header,
+    .wp-block-post-title {
+      display: none !important;
+    }
+
+    #redkeep-nestora-404,
+    #redkeep-nestora-404 * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* Fundo externo branco */
+    html,
+    body,
+    body:has(#redkeep-nestora-404),
+    body:has(#redkeep-nestora-404) .wp-site-blocks {
+      background: #ffffff !important;
+    }
+
+    /* Painel principal: mantém a cor original e ocupa quase toda a tela */
+    #redkeep-nestora-404 {
+      position: relative;
+      width: calc(100vw - 40px);
+      min-height: calc(100vh - 40px);
+      min-height: calc(100svh - 40px);
+      margin: 20px calc(50% - 50vw + 20px);
+      background-color: #eef2f6;
+      color: #0f172a;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow-x: clip;
+      border-radius: 26px;
+      border: 1px solid #e2e8f0;
+      box-shadow: 0 8px 30px rgba(15, 23, 42, 0.06);
+    }
+
+    /* Cabeçalho limpo */
+    #redkeep-nestora-404 .rk-header {
+      width: 100%;
+      padding: 24px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    #redkeep-nestora-404 .rk-logo-link {
+      display: inline-flex;
+      align-items: center;
+      text-decoration: none;
+    }
+
+    #redkeep-nestora-404 .rk-logo-link img {
+      max-height: 44px;
+      width: auto;
+      display: block;
+    }
+
+    #redkeep-nestora-404 .rk-nav {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    #redkeep-nestora-404 .rk-nav-btn {
+      appearance: none;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      padding: 9px 18px;
+      border-radius: 999px;
+      text-decoration: none;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      background: transparent;
+      color: #1e293b;
+      border: 1px solid #cbd5e1;
+    }
+
+    #redkeep-nestora-404 .rk-nav-btn:hover {
+      background-color: #0f172a;
+      color: #ffffff;
+      border-color: #0f172a;
+    }
+
+    /* Centro principal */
+    #redkeep-nestora-404 .rk-main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 16px 24px 40px;
+      animation: rkFadeUp 0.6s ease-out both;
+    }
+
+    /* 404 gigante com arte de cibersegurança preenchida dentro dos números */
+    #redkeep-nestora-404 .rk-404-wrap {
+      width: 100%;
+      max-width: 760px;
+      margin: 0 auto 12px;
+    }
+
+    #redkeep-nestora-404 .rk-404-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+      filter: drop-shadow(0 18px 28px rgba(15, 23, 42, 0.14));
+    }
+
+    #redkeep-nestora-404 .rk-title {
+      font-size: clamp(22px, 3vw, 34px);
+      font-weight: 800;
+      color: #0f172a;
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+    }
+
+    #redkeep-nestora-404 .rk-subtitle {
+      font-size: clamp(14.5px, 1.6vw, 17px);
+      font-weight: 500;
+      color: #475569;
+      max-width: 560px;
+      line-height: 1.5;
+      margin-bottom: 28px;
+    }
+
+    #redkeep-nestora-404 .rk-cta {
+      appearance: none;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 14.5px;
+      font-weight: 700;
+      padding: 14px 30px;
+      border-radius: 999px;
+      background-color: #0f172a;
+      color: #ffffff;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 10px 24px -8px rgba(15, 23, 42, 0.45);
+      transition: all 0.22s ease;
+    }
+
+    #redkeep-nestora-404 .rk-cta:hover {
+      background-color: #0284c7;
+      transform: translateY(-2px);
+      box-shadow: 0 14px 28px -8px rgba(2, 132, 199, 0.55);
+    }
+
+    /* Rodapé discreto */
+    #redkeep-nestora-404 .rk-footer {
+      width: 100%;
+      padding: 18px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 24px;
+      flex-wrap: wrap;
+      border-top: 1px solid rgba(15, 23, 42, 0.08);
+    }
+
+    #redkeep-nestora-404 .rk-footer button {
+      background: none;
+      border: none;
+      color: #64748b;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: color 0.2s ease;
+    }
+
+    #redkeep-nestora-404 .rk-footer button:hover {
+      color: #0f172a;
+      text-decoration: underline;
+    }
+
+    /* Modal */
+    #redkeep-nestora-404 .rk-modal-bg {
+      position: fixed;
+      inset: 0;
+      z-index: 99999;
+      background-color: rgba(15, 23, 42, 0.55);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    #redkeep-nestora-404 .rk-modal-bg.open {
+      display: flex;
+      animation: rkFadeIn 0.2s ease-out;
+    }
+
+    #redkeep-nestora-404 .rk-modal-card {
+      width: 100%;
+      max-width: 600px;
+      max-height: 82vh;
+      overflow-y: auto;
+      background-color: #ffffff;
+      color: #0f172a;
+      border-radius: 16px;
+      padding: 26px;
+      box-shadow: 0 24px 50px rgba(15, 23, 42, 0.22);
+    }
+
+    #redkeep-nestora-404 .rk-modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 12px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    #redkeep-nestora-404 .rk-modal-head h2 {
+      font-size: 19px;
+      font-weight: 800;
+    }
+
+    #redkeep-nestora-404 .rk-close-btn {
+      background-color: #f1f5f9;
+      color: #0f172a;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 5px 12px;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    #redkeep-nestora-404 .rk-service-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+    }
+
+    #redkeep-nestora-404 .rk-service-item {
+      background-color: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 14px;
+    }
+
+    #redkeep-nestora-404 .rk-service-item h3 {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 6px;
+    }
+
+    #redkeep-nestora-404 .rk-service-item p,
+    #redkeep-nestora-404 .rk-modal-body p {
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: #475569;
+    }
+
+    #redkeep-nestora-404 .rk-modal-body p {
+      margin-bottom: 10px;
+    }
+
+    @keyframes rkFadeUp {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes rkFadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    /* Tablets */
+    @media (max-width: 1024px) {
+      #redkeep-nestora-404 {
+        width: calc(100vw - 28px);
+        min-height: calc(100vh - 28px);
+        min-height: calc(100svh - 28px);
+        margin: 14px calc(50% - 50vw + 14px);
+        border-radius: 22px;
+      }
+
+      #redkeep-nestora-404 .rk-header { padding: 20px 24px; }
+    }
+
+    /* Celulares */
+    @media (max-width: 600px) {
+      #redkeep-nestora-404 {
+        width: calc(100vw - 16px);
+        min-height: calc(100vh - 16px);
+        min-height: calc(100svh - 16px);
+        margin: 8px calc(50% - 50vw + 8px);
+        border-radius: 18px;
+      }
+
+      #redkeep-nestora-404 .rk-header { padding: 18px 16px; }
+      #redkeep-nestora-404 .rk-logo-link img { max-height: 34px; }
+      #redkeep-nestora-404 .rk-main { padding: 20px 16px 32px; }
+      #redkeep-nestora-404 .rk-footer { padding: 18px 12px; gap: 16px; }
+    }
+  </style>
+
+  <header class="rk-header">
+    <a href="#" class="rk-logo-link" onclick="rkCloseNestoraModal(); return false;" aria-label="RedKeep">
+      <img src="https://ambient-aliceblue-frog-80.hostingersite.com/wp-content/uploads/2026/12/redkeep-logo.png" alt="RedKeep">
+    </a>
+
+    <nav class="rk-nav" aria-label="Navegação">
+      <button type="button" class="rk-nav-btn" onclick="rkOpenNestoraModal('servicos')">Serviços</button>
+      <!-- TROQUE O E-MAIL ABAIXO QUANDO DEFINIR O OFICIAL -->
+      <a href="mailto:contato@redkeep.com.br" class="rk-nav-btn">Contato</a>
+    </nav>
+  </header>
+
+  <main class="rk-main">
+    <div class="rk-404-wrap" aria-label="404">
+      <svg class="rk-404-svg" viewBox="0 0 800 280" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <!-- Padrão visual de cibersegurança preenchido dentro dos números 404 -->
+          <pattern id="rkCyberFill" patternUnits="userSpaceOnUse" width="800" height="280">
+            <rect width="800" height="280" fill="#061224"/>
+            <linearGradient id="rkBgGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#0a2540"/>
+              <stop offset="50%" stop-color="#0e4a7b"/>
+              <stop offset="100%" stop-color="#06182c"/>
+            </linearGradient>
+            <rect width="800" height="280" fill="url(#rkBgGrad)"/>
+            <!-- Grade tecnológica -->
+            <g stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1.2">
+              <line x1="0" y1="40" x2="800" y2="40"/>
+              <line x1="0" y1="90" x2="800" y2="90"/>
+              <line x1="0" y1="140" x2="800" y2="140"/>
+              <line x1="0" y1="190" x2="800" y2="190"/>
+              <line x1="0" y1="240" x2="800" y2="240"/>
+              <line x1="80" y1="0" x2="80" y2="280"/>
+              <line x1="180" y1="0" x2="180" y2="280"/>
+              <line x1="280" y1="0" x2="280" y2="280"/>
+              <line x1="400" y1="0" x2="400" y2="280"/>
+              <line x1="520" y1="0" x2="520" y2="280"/>
+              <line x1="620" y1="0" x2="620" y2="280"/>
+              <line x1="720" y1="0" x2="720" y2="280"/>
+            </g>
+            <!-- Conexões de rede e circuitos -->
+            <g stroke="#7dd3fc" stroke-opacity="0.55" stroke-width="2" fill="none">
+              <polyline points="60,220 140,140 230,170 320,80 400,120 490,65 590,150 700,90 760,130"/>
+              <polyline points="100,60 180,100 260,70 360,180 460,155 560,210 660,160 740,220"/>
+              <circle cx="400" cy="140" r="88" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="2.5" stroke-dasharray="10 6"/>
+              <circle cx="400" cy="140" r="54" stroke="#bae6fd" stroke-opacity="0.45" stroke-width="2"/>
+            </g>
+            <!-- Nós luminosos -->
+            <g fill="#e0f2fe">
+              <circle cx="140" cy="140" r="5"/>
+              <circle cx="230" cy="170" r="4"/>
+              <circle cx="320" cy="80" r="6"/>
+              <circle cx="400" cy="120" r="6"/>
+              <circle cx="490" cy="65" r="5"/>
+              <circle cx="590" cy="150" r="6"/>
+              <circle cx="700" cy="90" r="5"/>
+              <circle cx="360" cy="180" r="4"/>
+              <circle cx="460" cy="155" r="5"/>
+              <circle cx="560" cy="210" r="4"/>
+            </g>
+            <!-- Brilhos suaves -->
+            <circle cx="210" cy="130" r="95" fill="#0ea5e9" fill-opacity="0.22"/>
+            <circle cx="400" cy="140" r="110" fill="#38bdf8" fill-opacity="0.20"/>
+            <circle cx="600" cy="140" r="95" fill="#0284c7" fill-opacity="0.24"/>
+          </pattern>
+        </defs>
+        <text x="50%" y="235" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-weight="900" font-size="270" letter-spacing="-8" fill="url(#rkCyberFill)">404</text>
+      </svg>
+    </div>
+
+    <h1 class="rk-title">Ops! Vulnerabilidade não encontrada</h1>
+    <p class="rk-subtitle">Veja o que a RedKeep pode fazer pela segurança da informação e proteção estratégica da sua empresa.</p>
+
+    <button type="button" class="rk-cta" onclick="rkOpenNestoraModal('servicos')">Ver nossos serviços</button>
+  </main>
+
+  <footer class="rk-footer">
+    <button type="button" onclick="rkOpenNestoraModal('termos')">Termos de Uso</button>
+    <button type="button" onclick="rkOpenNestoraModal('privacidade')">Política de Privacidade</button>
+  </footer>
+
+  <div id="rk-nestora-modal" class="rk-modal-bg" onclick="if(event.target === this) rkCloseNestoraModal()">
+    <div class="rk-modal-card" role="dialog" aria-modal="true" aria-labelledby="rk-nestora-modal-title">
+      <div class="rk-modal-head">
+        <h2 id="rk-nestora-modal-title">Informações</h2>
+        <button type="button" class="rk-close-btn" onclick="rkCloseNestoraModal()">Fechar ✕</button>
+      </div>
+      <div id="rk-nestora-modal-body" class="rk-modal-body"></div>
+    </div>
+  </div>
+
+  <script>
+    function rkOpenNestoraModal(tipo) {
+      var modal = document.getElementById('rk-nestora-modal');
+      var title = document.getElementById('rk-nestora-modal-title');
+      var body = document.getElementById('rk-nestora-modal-body');
+
+      if (tipo === 'servicos') {
+        title.textContent = 'Serviços — RedKeep';
+        body.innerHTML =
+          '<div class="rk-service-grid">' +
+            '<div class="rk-service-item"><h3>Pentest &amp; Vulnerabilidades</h3><p>Identificação de falhas em aplicações, redes e infraestrutura antes que sejam exploradas.</p></div>' +
+            '<div class="rk-service-item"><h3>Governança &amp; Conformidade</h3><p>Políticas de segurança, controles de acesso e adequação às normas do mercado.</p></div>' +
+            '<div class="rk-service-item"><h3>Resposta a Incidentes</h3><p>Atuação ágil na contenção, análise e recuperação de ambientes corporativos.</p></div>' +
+            '<div class="rk-service-item"><h3>Arquitetura Segura</h3><p>Revisão de nuvem, servidores e proteção de dados críticos do negócio.</p></div>' +
+          '</div>';
+      } else if (tipo === 'termos') {
+        title.textContent = 'Termos de Uso';
+        body.innerHTML =
+          '<p>Esta página apresenta informações institucionais sobre os serviços de consultoria e segurança da informação da RedKeep.</p>' +
+          '<p>O uso deste site não substitui propostas comerciais ou avaliações técnicas formais.</p>';
+      } else if (tipo === 'privacidade') {
+        title.textContent = 'Política de Privacidade';
+        body.innerHTML =
+          '<p>A RedKeep trata informações de contato com confidencialidade e alinhamento às boas práticas de proteção de dados.</p>' +
+          '<p>Os dados enviados por e-mail são usados exclusivamente para retorno comercial ou técnico solicitado.</p>';
+      }
+
+      modal.classList.add('open');
+    }
+
+    function rkCloseNestoraModal() {
+      var modal = document.getElementById('rk-nestora-modal');
+      if (modal) modal.classList.remove('open');
+    }
+
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape') rkCloseNestoraModal();
+    });
+  </script>
+</div>
